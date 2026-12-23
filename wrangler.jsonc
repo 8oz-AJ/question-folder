@@ -1,0 +1,15 @@
+{
+  "name": "question-board",
+  "main": "index.js",
+  "compatibility_date": "2026-04-26",
+  "compatibility_flags": ["nodejs_compat"],
+  "account_id": "0bf2072b8ade142155e5efe1121de16d",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "question-board-db",
+      "database_id": "a466eff3-75e1-43e3-b744-421163bef5e7",
+      "remote": true
+    }
+  ]
+}
